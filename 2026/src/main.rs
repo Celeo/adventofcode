@@ -7,11 +7,14 @@ use log::{debug, error};
 use std::{env, fs, process};
 
 mod day01;
+mod day02;
 
 #[allow(clippy::type_complexity)]
 const DAY_RESOLVER: &[(&str, fn(&str))] = &[
     ("day01a", day01::part_a::run),
     ("day01b", day01::part_b::run),
+    ("day02a", day02::part_a::run),
+    ("day02b", day02::part_b::run),
 ];
 
 /// Advent of Code 2023
